@@ -1,0 +1,16 @@
+.hand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+    position: relative;
+    perspective: 1000px;
+}
+
+.hand.local {
+    bottom: 20px;
+}
+
+.hand.remote {
+    transform: scale(0.6);
+}

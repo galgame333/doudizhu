@@ -1,26 +1,22 @@
 :root {
-  font-family: 'Microsoft YaHei', 'PingFang SC', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
-  color: #ffffff;
-  background-color: #1a1a2e;
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  --felt-green: #35654d;
+  --felt-dark: #2a523e;
+  --card-width: 80px;
+  --card-height: 110px;
+  --gold: #ffd700;
+  --premium-font: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-* {
+body,
+html {
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
-}
-
-html,
-body {
   width: 100%;
   height: 100%;
   overflow: hidden;
+  background-color: #1a1a1a;
+  font-family: var(--premium-font);
+  user-select: none;
 }
 
 #root {
@@ -29,5 +25,12 @@ body {
 }
 
 button {
-  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+button:active {
+  transform: scale(0.95);
 }
